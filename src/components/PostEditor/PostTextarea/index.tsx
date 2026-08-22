@@ -107,6 +107,7 @@ const PostTextarea = forwardRef<
       return () => ro.disconnect()
     }, [])
     const editor = useEditor({
+      autofocus: 'end',
       extensions: [
         Document,
         Paragraph,
